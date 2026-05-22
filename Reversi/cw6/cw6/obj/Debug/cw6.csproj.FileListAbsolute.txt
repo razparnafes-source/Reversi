@@ -1,0 +1,69 @@
+d:\documents\visual studio 2013\Projects\cw6\cw6\bin\Debug\cw6.exe.config
+d:\documents\visual studio 2013\Projects\cw6\cw6\bin\Debug\cw6.exe
+d:\documents\visual studio 2013\Projects\cw6\cw6\bin\Debug\cw6.pdb
+d:\documents\visual studio 2013\Projects\cw6\cw6\obj\Debug\cw6.Form1.resources
+d:\documents\visual studio 2013\Projects\cw6\cw6\obj\Debug\cw6.Properties.Resources.resources
+d:\documents\visual studio 2013\Projects\cw6\cw6\obj\Debug\cw6.csproj.GenerateResource.Cache
+d:\documents\visual studio 2013\Projects\cw6\cw6\obj\Debug\cw6.exe
+d:\documents\visual studio 2013\Projects\cw6\cw6\obj\Debug\cw6.pdb
+D:\Documents\Visual Studio 2013\Projects\cw6\cw6\obj\Debug\cw6.csprojResolveAssemblyReference.cache
+F:\cw6\cw6\bin\Debug\cw6.exe.config
+F:\cw6\cw6\obj\Debug\cw6.exe
+F:\cw6\cw6\obj\Debug\cw6.pdb
+F:\cw6\cw6\bin\Debug\cw6.exe
+F:\cw6\cw6\bin\Debug\cw6.pdb
+F:\cw6\cw6\obj\Debug\cw6.csprojResolveAssemblyReference.cache
+F:\cw6\cw6\obj\Debug\cw6.Form1.resources
+F:\cw6\cw6\obj\Debug\cw6.Properties.Resources.resources
+F:\cw6\cw6\obj\Debug\cw6.csproj.GenerateResource.Cache
+C:\Users\user\Desktop\cw6\cw6\bin\Debug\cw6.exe.config
+C:\Users\user\Desktop\cw6\cw6\obj\Debug\cw6.exe
+C:\Users\user\Desktop\cw6\cw6\obj\Debug\cw6.pdb
+C:\Users\user\Desktop\cw6\cw6\bin\Debug\cw6.exe
+C:\Users\user\Desktop\cw6\cw6\bin\Debug\cw6.pdb
+C:\Users\user\Desktop\cw6\cw6\obj\Debug\cw6.csprojResolveAssemblyReference.cache
+C:\Users\user\Desktop\cw6\cw6\obj\Debug\cw6.Form1.resources
+C:\Users\user\Desktop\cw6\cw6\obj\Debug\cw6.Properties.Resources.resources
+C:\Users\user\Desktop\cw6\cw6\obj\Debug\cw6.csproj.GenerateResource.Cache
+D:\יאסא\כיתה יא\C#\cw6\cw6\bin\Debug\cw6.exe.config
+D:\יאסא\כיתה יא\C#\cw6\cw6\obj\Debug\cw6.exe
+D:\יאסא\כיתה יא\C#\cw6\cw6\obj\Debug\cw6.pdb
+D:\יאסא\כיתה יא\C#\cw6\cw6\bin\Debug\cw6.exe
+D:\יאסא\כיתה יא\C#\cw6\cw6\bin\Debug\cw6.pdb
+D:\יאסא\כיתה יא\C#\cw6\cw6\obj\Debug\cw6.csprojResolveAssemblyReference.cache
+D:\יאסא\כיתה יא\C#\cw6\cw6\obj\Debug\cw6.Form1.resources
+D:\יאסא\כיתה יא\C#\cw6\cw6\obj\Debug\cw6.Properties.Resources.resources
+D:\יאסא\כיתה יא\C#\cw6\cw6\obj\Debug\cw6.csproj.GenerateResource.Cache
+F:\יאסא\כיתה יא\C#\cw6\cw6\bin\Debug\cw6.exe.config
+F:\יאסא\כיתה יא\C#\cw6\cw6\obj\Debug\cw6.exe
+F:\יאסא\כיתה יא\C#\cw6\cw6\obj\Debug\cw6.pdb
+F:\יאסא\כיתה יא\C#\cw6\cw6\bin\Debug\cw6.exe
+F:\יאסא\כיתה יא\C#\cw6\cw6\bin\Debug\cw6.pdb
+F:\יאסא\כיתה יא\C#\cw6\cw6\obj\Debug\cw6.csprojResolveAssemblyReference.cache
+F:\יאסא\כיתה יא\C#\cw6\cw6\obj\Debug\cw6.Form1.resources
+F:\יאסא\כיתה יא\C#\cw6\cw6\obj\Debug\cw6.Properties.Resources.resources
+F:\יאסא\כיתה יא\C#\cw6\cw6\obj\Debug\cw6.csproj.GenerateResource.Cache
+C:\Users\Raz\Desktop\cw6\cw6\bin\Debug\cw6.exe.config
+C:\Users\Raz\Desktop\cw6\cw6\obj\Debug\cw6.exe
+C:\Users\Raz\Desktop\cw6\cw6\obj\Debug\cw6.pdb
+C:\Users\Raz\Desktop\c#\cw6\cw6\bin\Debug\cw6.exe.config
+C:\Users\Raz\Desktop\c#\cw6\cw6\obj\Debug\cw6.exe
+C:\Users\Raz\Desktop\c#\cw6\cw6\obj\Debug\cw6.pdb
+C:\Users\Raz\Desktop\c#\cw6\cw6\bin\Debug\cw6.exe
+C:\Users\Raz\Desktop\c#\cw6\cw6\bin\Debug\cw6.pdb
+C:\Users\Raz\Desktop\c#\cw6\cw6\obj\Debug\cw6.csprojResolveAssemblyReference.cache
+C:\Users\Raz\Desktop\c#\cw6\cw6\obj\Debug\cw6.Form1.resources
+C:\Users\Raz\Desktop\c#\cw6\cw6\obj\Debug\cw6.Properties.Resources.resources
+C:\Users\Raz\Desktop\c#\cw6\cw6\obj\Debug\cw6.csproj.GenerateResource.Cache
+C:\Users\Raz\Desktop\פרוייקט 5 דברים גמורים\Reversi\cw6\cw6\bin\Debug\cw6.exe.config
+C:\Users\Raz\Desktop\פרוייקט 5 דברים גמורים\Reversi\cw6\cw6\obj\Debug\cw6.exe
+C:\Users\Raz\Desktop\פרוייקט 5 דברים גמורים\Reversi\cw6\cw6\obj\Debug\cw6.pdb
+C:\Users\Raz\Desktop\פרוייקט 5 דברים גמורים\Reversi\cw6\cw6\bin\Debug\cw6.exe
+C:\Users\Raz\Desktop\פרוייקט 5 דברים גמורים\Reversi\cw6\cw6\bin\Debug\cw6.pdb
+C:\Users\Raz\Desktop\פרוייקט 5 דברים גמורים\Reversi\cw6\cw6\obj\Debug\cw6.csprojResolveAssemblyReference.cache
+C:\Users\Raz\Desktop\פרוייקט 5 דברים גמורים\Reversi\cw6\cw6\obj\Debug\cw6.Form1.resources
+C:\Users\Raz\Desktop\פרוייקט 5 דברים גמורים\Reversi\cw6\cw6\obj\Debug\cw6.Properties.Resources.resources
+C:\Users\Raz\Desktop\פרוייקט 5 דברים גמורים\Reversi\cw6\cw6\obj\Debug\cw6.csproj.GenerateResource.Cache
+C:\Users\Raz\Desktop\Code\פרוייקט 5 דברים גמורים\Reversi\cw6\cw6\bin\Debug\cw6.exe.config
+C:\Users\Raz\Desktop\Code\פרוייקט 5 דברים גמורים\Reversi\cw6\cw6\obj\Debug\cw6.exe
+C:\Users\Raz\Desktop\Code\פרוייקט 5 דברים גמורים\Reversi\cw6\cw6\obj\Debug\cw6.pdb
